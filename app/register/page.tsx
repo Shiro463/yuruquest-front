@@ -37,7 +37,7 @@ export default function RegisterPage(){
             const response =
                 await fetch(
 
-                    'http://localhost/api/register',
+                    'http://3.90.255.217/api/register',
 
                     {
 
